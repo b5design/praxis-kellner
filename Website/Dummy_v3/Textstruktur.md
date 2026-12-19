@@ -6,11 +6,10 @@ Alle Leistungsseiten und Wissensartikel verwenden dieselben Textbausteine. Live-
 
 | Variante | Leistungsseiten | Wissensartikel |
 |---|---|---|
-| A · Wissen zentriert, Leistungen breit (Standard) | volle Breite, Bausteine links/rechts | mittige Lesespalte (ca. 860 px) |
-| B · Beide breit mit Bausteinen | volle Breite, Bausteine links/rechts | volle Breite, je zwei Abschnitte nebeneinander |
-| C · Beide mit Titelspalte | Bausteinüberschrift links, Text rechts | Abschnittsüberschrift links, Text rechts |
+| A · Wissen zentriert, Leistungen mit Titelspalte (Standard) | Bausteinüberschrift links, Text rechts | mittige Lesespalte (ca. 860 px), Headline oben linksbündig |
+| B · Beide mit Titelspalte | Bausteinüberschrift links, Text rechts | Abschnittsüberschrift links, Text rechts |
 
-In allen Varianten gehen Teaser, Hinweise, Info-Boxen und Akkordeon-Bausteine über die volle Breite. Graue Linien über Überschriften und zwischen Stichpunkten entfallen.
+Teaser, Hinweise und Info-Boxen stehen bei Titelspalte in der rechten Textspalte. Graue Linien über Überschriften und zwischen Stichpunkten entfallen.
 
 ## Elemente
 

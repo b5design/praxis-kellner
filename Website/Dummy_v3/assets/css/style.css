@@ -871,8 +871,6 @@ article + .faq-sec { margin-top: clamp(64px, 7vw, 112px); }
 html[data-txt="mix"] .tx--wissen .tx-grid { grid-template-columns: minmax(0,1fr); max-width: 860px; margin: 0 auto; row-gap: 52px; }
 html[data-txt="mix"] .tx--wissen .tx-bc > p, html[data-txt="mix"] .tx--wissen .tx-list { max-width: none; }
 html[data-txt="mix"] .tx--wissen .tx-acc2 { grid-template-columns: minmax(0,1fr); row-gap: 12px; }
-html[data-txt="mix"] .ahead:has(+ .aimg) .wrap, html[data-txt="mix"] article .ahead .wrap { max-width: calc(860px + 2 * var(--pad)); }
-html[data-txt="mix"] .ahead h1 { max-width: none; }
 
 /* B · Beide breit: Abschnitte paarweise, Teaser/Hinweise/Boxen über volle Breite (Standardraster oben) */
 
@@ -981,3 +979,23 @@ html[data-foot="warm"] .footer { background: #3a3936; }
 #therapie.txs, #melatonin.txs { padding-top: clamp(64px, 7vw, 112px); }
 /* Mehr Abstand zwischen FAQ-Fläche und nachfolgenden Artikeln */
 .faq-sec + .sec { padding-top: clamp(80px, 9vw, 144px) !important; }
+
+/* ---------- Runde 26: Textlayout A neu = Wissen zentriert (Headline oben linksbündig), Leistungen mit Titelspalte; B = beide mit Titelspalte ---------- */
+html[data-txt="mix"] .tx--leistung .tx-grid { grid-template-columns: minmax(0,1fr); row-gap: clamp(56px, 5.6vw, 88px); }
+html[data-txt="mix"] .tx--leistung .tx-b { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,2fr); column-gap: var(--tx-cg); align-items: start; }
+html[data-txt="mix"] .tx--leistung .tx-bh { grid-column: 1; margin: 0; position: sticky; top: 120px; }
+html[data-txt="mix"] .tx--leistung .tx-bc { grid-column: 2; }
+html[data-txt="mix"] .tx--leistung .tx-b--note > .tx-note, html[data-txt="mix"] .tx--leistung .tx-b--raw > .note { grid-column: 1 / -1; }
+html[data-txt="mix"] .tx--leistung .tx-b--lead:not(:has(.tx-bh)) .tx-bc { grid-column: 1 / -1; }
+html[data-txt="mix"] .tx--leistung .tx-bc > p, html[data-txt="mix"] .tx--leistung .tx-list:not(.tx-list--2) { max-width: 46em; }
+html[data-txt="mix"] .tx--leistung .tx-acc2 { grid-template-columns: minmax(0,1fr); row-gap: 12px; }
+html[data-txt="mix"] .tx--leistung .tx-b--note > .tx-note, html[data-txt="mix"] .tx--leistung .tx-b--raw > .note, html[data-txt="mix"] .tx--leistung .tx-b--lead:not(:has(.tx-bh)) .tx-bc { grid-column: 2; }
+@media (max-width: 860px) { html[data-txt="mix"] .tx--leistung .tx-b--note > .tx-note, html[data-txt="mix"] .tx--leistung .tx-b--raw > .note, html[data-txt="mix"] .tx--leistung .tx-b--lead:not(:has(.tx-bh)) .tx-bc { grid-column: 1; } }
+@media (max-width: 860px) {
+  html[data-txt="mix"] .tx--leistung .tx-b { grid-template-columns: minmax(0,1fr); }
+  html[data-txt="mix"] .tx--leistung .tx-bh { position: static; margin-bottom: 20px; }
+  html[data-txt="mix"] .tx--leistung .tx-bc { grid-column: 1; }
+}
+/* Kontaktbox: Linie und mehr Abstand zwischen Telefon und Anfahrt-Button */
+html[data-form="side"] .fl__aside .facts { border-bottom: 1px solid var(--line); margin-bottom: 30px; }
+html[data-form="side"] .fl__aside .facts + .btn { margin-top: 0; }

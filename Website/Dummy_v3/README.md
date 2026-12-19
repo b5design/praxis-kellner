@@ -143,61 +143,69 @@ Schrift (Inter, Figtree, Manrope, Instrument Sans) · Navigation (Mega-Menü / P
 - Graue Linien über Überschriften und zwischen Stichpunkten entfallen. Hinweise „Bitte beachten Sie“ gehen immer über die volle Breite.
 - Therapieangebote, alle Wissensartikel und die übrigen Leistungsseiten auf das System umgestellt; FAQ auf allen Leistungsseiten grau-beige mit weißen Akkordeons.
 - Neue Seite `textbausteine.html` (Live-Übersicht) und `Textstruktur.md` (Formatierungsstruktur).
-- Backup des vorherigen Stands: `_backup_vor_fotos/gen_v3_runde15.py`, `style_runde15.css`, `main_runde15.js`.
+- Vorheriger Stand: Git-Commit f46bdc7 (Runde 25).
 
 ## Runde 17 – News auf der Startseite (19.12.2026)
 
 - Neue Dummy-Option „News (nur Startseite)“: Aus (Standard), A Karte im Startbild (weiße Karte unten rechts, schließbar), B Gelbe Leiste unter dem Bild (Hauptmeldung plus drei kurze Meldungen).
 - Inhalte (Weihnachtsgrüße, Sprechzeiten zwischen den Jahren, Drip Spa, Praxisurlaub) sind Dummy-Texte.
-- Backup des vorherigen Stands: `_backup_vor_fotos/gen_v3_runde16.py`, `style_runde16.css`, `main_runde16.js`.
+- Vorheriger Stand: Git-Commit f46bdc7 (Runde 25).
 
 ## Runde 18 – Feinschliff Textlayout und News (19.12.2026)
 
 - Therapieangebote: Die Tagline über „Diagnostik.“, „Therapie.“ und „Melatonin-Infusion.“ entfällt.
 - Textlayout C (Titelspalte): Teaser, Hinweise „Bitte beachten Sie“ und die Kostenbox stehen nur in der rechten Spalte.
 - News: neue Variante C „Grau-beige Leiste unter dem Bild“, die gelbe Leiste B bleibt.
-- Backup des vorherigen Stands: `_backup_vor_fotos/gen_v3_runde17.py`, `style_runde17.css`, `main_runde17.js`.
+- Vorheriger Stand: Git-Commit f46bdc7 (Runde 25).
 
 ## Runde 19 – Pfeile bei Ankerlinks (19.12.2026)
 
 - Links, die innerhalb derselben Seite springen (z. B. Therapieangebote: Diagnostik, Therapie, Melatonin-Infusion), zeigen einen Pfeil nach unten. Beim Überfahren bewegt er sich nach unten. Die Seite scrollt weich zum Abschnitt.
 - Links auf andere Seiten behalten den Pfeil nach rechts.
-- Backup des vorherigen Stands: `_backup_vor_fotos/style_runde18.css`.
+- Vorheriger Stand: Git-Commit f46bdc7 (Runde 25).
 
 ## Runde 20 – Ergänzende Schwerpunkte (19.12.2026)
 
 - Der Block „Weitere Leistungen“ am Ende jeder Leistungsseite heißt jetzt „Ergänzende Schwerpunkte“. Er zeigt nur 2–3 thematisch passende Leistungen in kompakten Zeilen.
 - Zuordnung: Multisystem → Borreliose, Darm, Tagesklinik · Darm → Multisystem, Therapie, Hausarzt · Borreliose → Multisystem, Tagesklinik, Therapie · Hausarzt → Therapie, Darm · Therapie → Tagesklinik, Multisystem, Hausarzt · Tagesklinik → Therapie, Multisystem, Borreliose.
 - Rückgängig: Dummy-Option „Weitere Leistungen (Leistungsseiten)“ → „Alle Leistungen groß“ zeigt die alte Liste.
-- Backup des vorherigen Stands: `_backup_vor_fotos/gen_v3_runde19.py`, `style_runde19.css`, `main_runde19.js`.
+- Vorheriger Stand: Git-Commit f46bdc7 (Runde 25).
 
 ## Runde 21 – Aufräumen (19.12.2026)
 
 - Dummy-Option „Buttons im Bildbereich“ entfernt; Startbilder bleiben ohne Buttons.
 - Block „Ergänzende Schwerpunkte“ / „Weitere Leistungen“ unten auf allen Leistungsseiten entfernt, ebenso die zugehörige Dummy-Option. Die Seiten enden mit den vertiefenden Artikeln.
 - News bleiben mit allen Varianten (Karte, gelbe Leiste, grau-beige Leiste).
-- Backup des vorherigen Stands: `_backup_vor_fotos/gen_v3_runde20.py`, `style_runde20.css`, `main_runde20.js`.
+- Vorheriger Stand: Git-Commit f46bdc7 (Runde 25).
 
 ## Runde 22 – Footer-Farbe testen (19.12.2026)
 
 - Neue Dummy-Option „Footer-Farbe“: Grau (bisher, #33373a, Standard), Braun #3e2e2c, Warmgrau #3a3936.
-- Backup des vorherigen Stands: `_backup_vor_fotos/gen_v3_runde21.py`, `style_runde21.css`, `main_runde21.js`.
+- Vorheriger Stand: Git-Commit f46bdc7 (Runde 25).
 
 ## Runde 23 – Trennlinien und Abstände (19.12.2026)
 
 - Therapieangebote: hellgraue Trennlinie unter Diagnostik (nach „Bitte beachten Sie“) und unter Therapie (nach den Therapiemethoden).
 - Dummy-Optionen starten mit „Dezent rund“ bei den Kacheln.
 - Mehr Abstand zwischen der grau-beigen FAQ-Fläche und den folgenden Artikeln (Wissensartikel und Leistungsseiten).
-- Backup des vorherigen Stands: `_backup_vor_fotos/gen_v3_runde22.py`, `style_runde22.css`, `main_runde22.js`.
+- Vorheriger Stand: Git-Commit f46bdc7 (Runde 25).
 
 ## Runde 24 – Kontaktseite vereinfacht (19.12.2026)
 
 - Terminformular fest zweispaltig; die Dummy-Option „Terminformular“ ist entfernt.
 - Links nur noch Einleitungstext, Adresse und Telefon. E-Mail, Sprechzeiten, Hinweis 1. Stock/Parken, Google-Maps-Button und Notfall-Hinweis sind entfernt (stehen weiterhin im Footer bzw. in den Patienteninformationen).
-- Backup des vorherigen Stands: `_backup_vor_fotos/gen_v3_runde23.py`, `style_runde23.css`, `main_runde23.js`.
+- Vorheriger Stand: Git-Commit f46bdc7 (Runde 25).
 
 ## Runde 25 – Kontaktseite mit Kontaktspalte (19.12.2026)
 
 - Terminformular links, grau-beige Kontaktbox rechts (feste Einstellung, nicht mehr zweispaltig).
 - In der Box unter Telefon wieder der Button „Anfahrt in Google Maps“ mit Link.
-- Backup des vorherigen Stands: `_backup_vor_fotos/gen_v3_runde24.py`, `main_runde24.js`.
+- Vorheriger Stand: Git-Commit f46bdc7 (Runde 25).
+
+## Runde 26 – Textlayout neu sortiert (19.12.2026)
+
+- Option „Beide breit mit Bausteinen“ entfernt.
+- A (Standard) neu: Wissensartikel zentriert in der Lesespalte, Headline oben linksbündig in voller Breite; Leistungsseiten mit Titelspalte (Bausteinüberschrift links, Text rechts).
+- B: Beide mit Titelspalte (bisher C).
+- Textbausteine-Seite und Textstruktur.md angepasst.
+- Vorheriger Stand: Git-Commit f46bdc7 (Runde 25).
