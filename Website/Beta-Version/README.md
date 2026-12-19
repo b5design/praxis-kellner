@@ -209,3 +209,8 @@ Schrift (Inter, Figtree, Manrope, Instrument Sans) · Navigation (Mega-Menü / P
 - B: Beide mit Titelspalte (bisher C).
 - Textbausteine-Seite und Textstruktur.md angepasst.
 - Vorheriger Stand: Git-Commit f46bdc7 (Runde 25).
+
+## Runde 27 – Umbenennung in Beta-Version (19.12.2026)
+
+- Der Ordner `Website/Dummy_v3` heißt jetzt `Website/Beta-Version`.
+- Neue URL: https://b5design.github.io/praxis-kellner/Website/Beta-Version/
