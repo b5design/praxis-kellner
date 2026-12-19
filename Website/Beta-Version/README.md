@@ -214,3 +214,8 @@ Schrift (Inter, Figtree, Manrope, Instrument Sans) · Navigation (Mega-Menü / P
 
 - Der Ordner `Website/Dummy_v3` heißt jetzt `Website/Beta-Version`.
 - Neue URL: https://b5design.github.io/praxis-kellner/Website/Beta-Version/
+
+## Runde 28 – Dummy-Optionen aufgeräumt (19.12.2026)
+
+- Hinweistext im Dummy-Panel nur noch: „Nur zur Abstimmung, entfällt in der finalen Website.“
+- Footer-Farbe: Braun entfernt, es bleiben Grau (Standard) und Warmgrau.
