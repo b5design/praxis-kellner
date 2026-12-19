@@ -189,3 +189,8 @@ Schrift (Inter, Figtree, Manrope, Instrument Sans) · Navigation (Mega-Menü / P
 - Dummy-Optionen starten mit „Dezent rund“ bei den Kacheln.
 - Mehr Abstand zwischen der grau-beigen FAQ-Fläche und den folgenden Artikeln (Wissensartikel und Leistungsseiten).
 - Backup des vorherigen Stands: `_backup_vor_fotos/gen_v3_runde22.py`, `style_runde22.css`, `main_runde22.js`.
+
+## Runde 24 – Kontaktseite vereinfacht (19.12.2026)
+
+- Terminformular fest zweispaltig; die Dummy-Option „Terminformular“ ist entfernt.
+- Links nur noch Einleitungstext, Adresse und Telefon. E-Mail, Sprechzeiten, Hinweis 1. Stock/Parken, Google-Maps-Button und Notfall-Hinweis sind entfernt (stehen weiterhin im Footer bzw. in den Patienteninformationen).
