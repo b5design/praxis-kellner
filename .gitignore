@@ -1,0 +1,25 @@
+# Nur die Website-Dummies werden veröffentlicht (Repo ist öffentlich).
+# Alles andere bleibt lokal: Fotos-Originale, Konzept-PDFs, Logos, Screenshots.
+/*
+!/.gitignore
+!/.nojekyll
+!/index.html
+!/README.md
+!/Website/
+/Website/*
+!/Website/Dummy_v1/
+!/Website/Dummy_v2/
+!/Website/Dummy_v3/
+
+# Nie hochladen
+/Fotos/
+*Facebook*
+*nicht_verwenden*
+*_backup*/
+*backup*
+*.tgz
+*.zip
+*.py
+Screenshots/
+*.pdf
+.DS_Store
