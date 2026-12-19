@@ -194,3 +194,10 @@ Schrift (Inter, Figtree, Manrope, Instrument Sans) · Navigation (Mega-Menü / P
 
 - Terminformular fest zweispaltig; die Dummy-Option „Terminformular“ ist entfernt.
 - Links nur noch Einleitungstext, Adresse und Telefon. E-Mail, Sprechzeiten, Hinweis 1. Stock/Parken, Google-Maps-Button und Notfall-Hinweis sind entfernt (stehen weiterhin im Footer bzw. in den Patienteninformationen).
+- Backup des vorherigen Stands: `_backup_vor_fotos/gen_v3_runde23.py`, `style_runde23.css`, `main_runde23.js`.
+
+## Runde 25 – Kontaktseite mit Kontaktspalte (19.12.2026)
+
+- Terminformular links, grau-beige Kontaktbox rechts (feste Einstellung, nicht mehr zweispaltig).
+- In der Box unter Telefon wieder der Button „Anfahrt in Google Maps“ mit Link.
+- Backup des vorherigen Stands: `_backup_vor_fotos/gen_v3_runde24.py`, `main_runde24.js`.

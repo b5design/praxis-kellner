@@ -1,7 +1,7 @@
 /* Arztpraxis Kellner – Website-Dummy v2 */
 (function () {
   var root = document.documentElement;
-  var defaults = { font: "instrument", accent: "yellow", corners: "soft", menu: "mega", notice: "grey", hero: "flur", form: "split", herobtn: "off", acc: "box", txt: "mix", news: "off", foot: "grey" }; /* Runde 12: neue Grundeinstellung */
+  var defaults = { font: "instrument", accent: "yellow", corners: "soft", menu: "mega", notice: "grey", hero: "flur", form: "side", herobtn: "off", acc: "box", txt: "mix", news: "off", foot: "grey" }; /* Runde 12: neue Grundeinstellung */
   var keys = Object.keys(defaults);
   var fixed = { accent: 1, acc: 1, herobtn: 1, form: 1 }; /* Runde 11: Akzent und FAQ-Variante fest */
   function get(k) { if (fixed[k]) return defaults[k]; var v; try { v = localStorage.getItem("pk5-" + k); } catch (e) {} if (k === "font" && v === "manrope") v = null; return v || defaults[k]; }
