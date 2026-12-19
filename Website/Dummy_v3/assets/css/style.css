@@ -802,3 +802,182 @@ html[data-corners="square"] { --r: 0px; }
 .carousel__btn svg { width: 22px; height: 12px; }
 @media (max-width: 760px) { .carousel__track { height: 360px; } .carousel__track figure, .carousel__track figure:nth-child(n) { flex-basis: 82%; } }
 #praxisraeume { scroll-margin-top: 110px; }
+
+/* ---------- Runde 15 ---------- */
+/* Leitgedanke: links dezent heller, rechts dezent dunkler */
+.quote { background: linear-gradient(115deg, #f6d44e 0%, #f8b81a 55%, #f99a00 100%); }
+/* Therapieangebote: durchgehend weiß, Bausteine ohne Fläche; nur Hinweise und Kosten grau */
+.ta .tb { background: transparent !important; padding: 0; }
+.ta .tb > .h-s { padding-top: 22px; border-top: 1px solid var(--line); }
+.ta .tb--note { background: var(--sand) !important; padding: clamp(28px, 3vw, 40px) !important; }
+.ta .tb--note > .h-s { padding-top: 0; border-top: 0; }
+.ta .tb--note p { font-size: 17px; }
+.ta .tb .list { margin-top: 18px; }
+.ta__grid { row-gap: clamp(40px, 4vw, 64px); column-gap: clamp(40px, 5vw, 88px); }
+/* Erklärungen zu den Therapiemethoden: graue, abgerundete Einträge auf Weiß, links und rechts */
+.ta .tb .faq details, .ta .sec--sand .tb .faq details { background: var(--sand) !important; border-radius: var(--rf) !important; }
+.ta .tb:has(> .faq) { padding: 0; }
+/* FAQ unter Artikeln: grau-beiger Hintergrund, Akkordeons weiß */
+.faq-sec.sec--sand .faq details { background: #fff !important; }
+article + .faq-sec { margin-top: clamp(64px, 7vw, 112px); }
+
+/* =========================================================
+   Runde 16: Einheitliches Textsystem (tx) für Leistungen und Wissen
+   Layouts über html[data-txt]: mix (A), grid (B), side (C)
+   ========================================================= */
+.tx { --tx-cg: clamp(40px, 5vw, 88px); --tx-rg: clamp(44px, 4.4vw, 72px); font-size: clamp(18px, 1.2vw, 20px); line-height: 1.7; }
+.tx-head { margin-bottom: clamp(44px, 4.4vw, 72px); }
+.tx-h2 { font-size: clamp(36px, 4.2vw, 68px); letter-spacing: -0.03em; margin-top: 20px; }
+.tx-h3 { font-size: clamp(24px, 1.8vw, 30px); letter-spacing: -0.02em; line-height: 1.2; font-weight: 500; margin: 0; }
+.tx-bh .label + .tx-h3 { margin-top: 14px; }
+.tx-bh { margin-bottom: 20px; }
+.tx-h4 { font-size: clamp(19px, 1.25vw, 21px); font-weight: 600; letter-spacing: -0.01em; line-height: 1.3; margin: 34px 0 10px; }
+.tx-bc > :first-child { margin-top: 0; }
+.tx-bc > :last-child { margin-bottom: 0; }
+.tx p { margin: 0 0 1em; }
+.tx-grid { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); column-gap: var(--tx-cg); row-gap: var(--tx-rg); align-items: start; }
+.tx-b { min-width: 0; }
+.tx-b--wide { grid-column: 1 / -1; }
+.tx-b--wide:not(.tx-b--acc):not(.tx-b--note):not(.tx-b--box) .tx-bc > p, .tx-b--wide .tx-bc > .tx-list:not(.tx-list--2) { max-width: 46em; }
+.tx-lead { font-size: clamp(22px, 1.8vw, 28px); line-height: 1.45; letter-spacing: -0.015em; color: var(--anthra); padding-left: 28px; border-left: 3px solid var(--accent); max-width: 38em; margin: 0 !important; }
+.tx-lead b { font-weight: 500; }
+.tx-b--lead .tx-bh { margin-bottom: 18px; }
+.tx-list { list-style: none; padding: 0; margin: 0 0 1em; }
+.tx-list li { position: relative; padding-left: 28px; margin-bottom: 10px; }
+.tx-list li::before { content: ""; position: absolute; left: 0; top: .82em; width: 12px; height: 2px; background: var(--accent); }
+.tx-list__d { display: block; color: var(--meta); font-size: 16px; line-height: 1.55; margin-top: 4px; }
+.tx-list--2 { columns: 2; column-gap: var(--tx-cg); }
+.tx-list--2 li { break-inside: avoid; }
+.tx-quote { margin: 36px 0; font-size: clamp(24px, 2vw, 34px); line-height: 1.3; letter-spacing: -0.02em; color: var(--anthra); }
+.tx-quote::before { content: "\201E"; display: block; color: var(--accent); font-size: 1.8em; line-height: .5; margin-bottom: 14px; }
+.tx-note { background: var(--sand); border-radius: var(--r); padding: clamp(26px, 2.8vw, 40px) clamp(26px, 3vw, 48px); font-size: 17px; line-height: 1.65; }
+.tx-note .tx-h4 { margin: 0 0 10px; }
+.tx-note p { max-width: 62em; }
+.tx-note p:last-child { margin-bottom: 0; }
+.tx-box { display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; background: var(--sand); border-radius: var(--r); padding: clamp(26px, 2.8vw, 36px) clamp(26px, 3vw, 44px); }
+.tx-box b { display: block; font-weight: 500; font-size: 21px; letter-spacing: -0.01em; margin-top: 8px; }
+.tx-box__t { margin: 8px 0 0 !important; font-size: 16px; color: var(--muted); max-width: 34em; }
+.tx-b--raw .note { margin: 0; }
+.tx-acc2 { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); column-gap: 24px; align-items: start; }
+.tx .faq { margin: 0; max-width: none; display: grid; gap: 12px; align-content: start; }
+.tx .faq details, .sec--sand .tx .faq details { background: var(--sand) !important; border-radius: var(--rf) !important; }
+.tx .faq summary { padding: 24px 30px; font-size: clamp(19px, 1.35vw, 22px); }
+.tx .faq details > div { padding: 0 30px 28px; font-size: 17px; }
+.txs + .txs { padding-top: 0; }
+.abody-tx { padding: clamp(56px, 7vw, 96px) 0 0; }
+.abody-tx .tx-b--box { margin-top: 8px; }
+
+/* A · Wissen zentriert (Artikel in Lesespalte), Leistungen breit */
+html[data-txt="mix"] .tx--wissen .tx-grid { grid-template-columns: minmax(0,1fr); max-width: 860px; margin: 0 auto; row-gap: 52px; }
+html[data-txt="mix"] .tx--wissen .tx-bc > p, html[data-txt="mix"] .tx--wissen .tx-list { max-width: none; }
+html[data-txt="mix"] .tx--wissen .tx-acc2 { grid-template-columns: minmax(0,1fr); row-gap: 12px; }
+html[data-txt="mix"] .ahead:has(+ .aimg) .wrap, html[data-txt="mix"] article .ahead .wrap { max-width: calc(860px + 2 * var(--pad)); }
+html[data-txt="mix"] .ahead h1 { max-width: none; }
+
+/* B · Beide breit: Abschnitte paarweise, Teaser/Hinweise/Boxen über volle Breite (Standardraster oben) */
+
+/* C · Titelspalte: Überschrift links, Inhalt rechts */
+html[data-txt="side"] .tx-grid { grid-template-columns: minmax(0,1fr); row-gap: clamp(56px, 5.6vw, 88px); }
+html[data-txt="side"] .tx-b { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,2fr); column-gap: var(--tx-cg); align-items: start; }
+html[data-txt="side"] .tx-bh { grid-column: 1; margin: 0; position: sticky; top: 120px; }
+html[data-txt="side"] .tx-bc { grid-column: 2; }
+html[data-txt="side"] .tx-b--note > .tx-note, html[data-txt="side"] .tx-b--raw > .note { grid-column: 1 / -1; }
+html[data-txt="side"] .tx-b--lead:not(:has(.tx-bh)) .tx-bc { grid-column: 1 / -1; }
+html[data-txt="side"] .tx-bc > p, html[data-txt="side"] .tx-list:not(.tx-list--2) { max-width: 46em; }
+html[data-txt="side"] .tx-acc2 { grid-template-columns: minmax(0,1fr); row-gap: 12px; }
+
+@media (max-width: 860px) {
+  .tx-grid, html[data-txt] .tx-grid { grid-template-columns: minmax(0,1fr); }
+  html[data-txt="side"] .tx-b { grid-template-columns: minmax(0,1fr); }
+  html[data-txt="side"] .tx-bh { position: static; margin-bottom: 20px; }
+  html[data-txt="side"] .tx-bc { grid-column: 1; }
+  .tx-acc2 { grid-template-columns: minmax(0,1fr); row-gap: 12px; }
+  .tx-list--2 { columns: 1; }
+}
+
+/* Dummy-Panel: Link zur Übersicht */
+.dp__link { display: inline-block; margin-top: 10px; font-size: 13px; text-decoration: underline; text-underline-offset: 3px; }
+/* Übersicht Textbausteine */
+.sg { display: inline-block; vertical-align: middle; font: 500 11px/1 ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: 0; text-transform: none; color: #8a6a00; background: #fbefc4; border-radius: 4px; padding: 4px 7px; margin: 0 10px 6px 0; }
+.tx-bc > .sg, .tx-note > .sg { display: table; margin-bottom: 10px; }
+.sg-intro { max-width: 980px; }
+.sg-modes { margin-top: 36px; }
+.sg-table { overflow-x: auto; }
+.sg-table table { width: 100%; border-collapse: collapse; font-size: 16px; line-height: 1.5; background: #fff; }
+.sg-table th { text-align: left; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; font-weight: 600; padding: 16px 18px; background: var(--anthra); color: #fff; }
+.sg-table td { padding: 16px 18px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.sg-table td b { font-weight: 600; }
+.sg-table code { font-size: 13px; background: var(--sand); padding: 2px 6px; border-radius: 3px; }
+
+/* ---------- Runde 17: News auf der Startseite (html[data-news]: off | card | band) ---------- */
+.newscard, .newsband { display: none; }
+html[data-news="card"] .newscard:not(.is-hidden) { display: block; }
+html[data-news="band"] .newsband { display: block; }
+html[data-news="card"] .hero__scroll { display: none; }
+.newscard { position: absolute; right: var(--pad); bottom: clamp(48px, 8vh, 104px); z-index: 2; width: min(400px, calc(100% - 2 * var(--pad))); background: #fff; color: var(--anthra); border-radius: var(--r); padding: 30px 32px 28px; box-shadow: 0 24px 60px rgba(0,0,0,.22); border-top: 4px solid var(--accent); font-size: 16px; line-height: 1.6; animation: newsIn .9s 1.2s var(--ease) both; }
+@keyframes newsIn { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+.newscard__meta { display: flex; align-items: center; gap: 14px; font-size: 13px; color: var(--meta); margin-bottom: 14px; }
+.newscard__meta .label { font-size: 12px; font-weight: 600; color: var(--accent-ink); }
+.newscard__t { font-size: 26px; letter-spacing: -0.02em; line-height: 1.15; margin: 0 0 10px; }
+.newscard p { margin: 0 0 18px; }
+.newscard .more { font-size: 15px; }
+.newscard__x { position: absolute; top: 14px; right: 14px; width: 34px; height: 34px; border: 0; background: none; color: var(--anthra); cursor: pointer; display: grid; place-items: center; border-radius: 50%; }
+.newscard__x:hover { background: var(--sand); }
+.newscard__x svg { width: 13px; height: 13px; }
+@media (max-width: 1100px) { html[data-news="card"] .hero .wrap { padding-bottom: 300px; } }
+@media (max-width: 640px) { .newscard { left: var(--pad); right: var(--pad); width: auto; bottom: 24px; padding: 24px 24px 22px; } .newscard__t { font-size: 22px; } html[data-news="card"] .hero .wrap { padding-bottom: 330px; } }
+
+.newsband { background: linear-gradient(115deg, #f6d44e 0%, #f8b81a 55%, #f99a00 100%); color: var(--anthra); padding: clamp(48px, 5.5vw, 88px) 0; }
+.newsband .wrap { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.5fr); gap: clamp(40px, 6vw, 112px); align-items: start; }
+.newsband__t { font-size: clamp(32px, 3.4vw, 54px); letter-spacing: -0.03em; margin: 18px 0 18px; }
+.newsband__main p { margin: 0; max-width: 32em; font-size: clamp(17px, 1.15vw, 19px); }
+.newsband__list { display: grid; border-top: 1px solid rgba(51,55,58,.25); }
+.newsband__i { display: grid; grid-template-columns: 110px minmax(0,1fr) 40px; column-gap: 24px; padding: 22px 0; border-bottom: 1px solid rgba(51,55,58,.25); align-items: start; transition: padding .3s var(--ease); }
+.newsband__i:hover { padding-left: 10px; }
+.newsband__d { grid-row: 1 / span 2; font-size: 14px; letter-spacing: .04em; padding-top: 4px; }
+.newsband__i b { font-weight: 500; font-size: clamp(19px, 1.4vw, 23px); letter-spacing: -0.01em; line-height: 1.3; }
+.newsband__x { grid-column: 2; font-size: 16px; line-height: 1.55; margin-top: 6px; }
+.newsband__i i { grid-column: 3; grid-row: 1 / span 2; align-self: center; justify-self: end; }
+.newsband__i .ar { width: 28px; }
+@media (max-width: 860px) { .newsband .wrap { grid-template-columns: 1fr; } .newsband__i { grid-template-columns: minmax(0,1fr) 32px; } .newsband__d { grid-row: auto; grid-column: 1; padding: 0 0 6px; } .newsband__i b, .newsband__x { grid-column: 1; } .newsband__i i { grid-column: 2; grid-row: 1 / span 3; } }
+
+/* ---------- Runde 18 ---------- */
+/* Leistungsabschnitte ohne doppelte Tagline */
+.tx-head--nolabel .tx-h2 { margin-top: 0; }
+/* Layout C: Teaser, Hinweise, Kosten und Boxen nur in der rechten Spalte */
+html[data-txt="side"] .tx-b--note > .tx-note, html[data-txt="side"] .tx-b--raw > .note, html[data-txt="side"] .tx-b--lead:not(:has(.tx-bh)) .tx-bc { grid-column: 2; }
+@media (max-width: 860px) { html[data-txt="side"] .tx-b--note > .tx-note, html[data-txt="side"] .tx-b--raw > .note, html[data-txt="side"] .tx-b--lead:not(:has(.tx-bh)) .tx-bc { grid-column: 1; } }
+/* News-Leiste C: grau-beige Fläche */
+html[data-news="sand"] .newsband { display: block; background: var(--sand); }
+html[data-news="sand"] .newsband__list, html[data-news="sand"] .newsband__i { border-color: var(--line); }
+html[data-news="sand"] .newsband .label { color: var(--accent-ink); font-weight: 600; }
+html[data-news="sand"] .newsband__d { color: var(--meta); }
+html[data-news="sand"] .newsband__i:hover b { color: var(--accent-ink); }
+
+/* ---------- Runde 19: Ankerlinks innerhalb der Seite mit Pfeil nach unten ---------- */
+a[href^="#"] .ar { transform: rotate(90deg); }
+.focus a[href^="#"] i { display: inline-flex; justify-content: center; }
+.focus a[href^="#"]:hover i, .more[href^="#"]:hover i { transform: translateY(6px); }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* ---------- Runde 20: „Ergänzende Schwerpunkte“ kompakt, alte Liste umschaltbar (html[data-more]: rel | all) ---------- */
+.more-all, html[data-more="all"] .more-rel { display: none; }
+html[data-more="all"] .more-all { display: block; }
+.focus--compact a { grid-template-columns: 36px minmax(0, .8fr) minmax(0, 1.25fr) 32px; padding: 16px 0; gap: 12px 24px; }
+.focus--compact .n .ico { width: 26px; height: 26px; }
+.focus--compact .t { font-size: clamp(18px, 1.3vw, 21px); letter-spacing: -0.01em; }
+.focus--compact .d { font-size: 15px; line-height: 1.5; }
+.focus--compact .ar { width: 22px; }
+@media (max-width: 860px) { .focus--compact .d { display: none; } .focus--compact a { grid-template-columns: 32px minmax(0,1fr) 28px; } }
+
+/* ---------- Runde 22: Footer-Farbe zum Testen (html[data-foot]: grey | brown | warm) ---------- */
+html[data-foot="brown"] .footer { background: #3e2e2c; }
+html[data-foot="warm"] .footer { background: #3a3936; }
+
+/* ---------- Runde 23 ---------- */
+/* Therapieangebote: hellgraue Trennlinie nach Diagnostik und nach Therapie */
+#diagnostik .tx, #therapie .tx { padding-bottom: clamp(64px, 7vw, 112px); border-bottom: 1px solid var(--line); }
+#therapie.txs, #melatonin.txs { padding-top: clamp(64px, 7vw, 112px); }
+/* Mehr Abstand zwischen FAQ-Fläche und nachfolgenden Artikeln */
+.faq-sec + .sec { padding-top: clamp(80px, 9vw, 144px) !important; }

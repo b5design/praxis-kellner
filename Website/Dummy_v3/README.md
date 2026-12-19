@@ -128,3 +128,64 @@ Schrift (Inter, Figtree, Manrope, Instrument Sans) · Navigation (Mega-Menü / P
 - Praxisräume als Karussell (6 Bilder, Pfeile, Zähler, wischbar auf dem Handy).
 - Therapieangebote: Diagnostik, Therapie und Melatonin als Bausteine links und rechts, dazwischen Texte über die volle Breite; Überschrift jeweils oben, Bausteine bündig darunter.
 - Stand davor: _backup_vor_fotos/ (gen_v3_runde13.py, style_runde13.css, main_runde13.js)
+
+## Runde 15 (19.12.2026)
+- Leitgedanke: Verlauf links dezent heller, rechts dezent dunkler; Zitat „Schnelle Lösungen für komplexe medizinische Probleme gibt es selten – …“.
+- Karussell Praxisräume: letztes Bild (Infusionsplatz) entfernt, jetzt 5 Bilder.
+- Therapieangebote: Diagnostik, Therapie und Melatonin durchgehend weiß, Bausteine ohne Fläche; „Bitte beachten Sie“ und Kosten als graue Kästen; Therapiemethoden-Akkordeon mit grauen, abgerundeten Einträgen links und rechts.
+- FAQ-Bereiche (u. a. unter jedem Artikel): grau-beiger Hintergrund, Akkordeons weiß.
+- Stand davor: _backup_vor_fotos/ (gen_v3_runde14.py, style_runde14.css)
+
+## Runde 16 – Einheitliches Textlayout (19.12.2026)
+
+- Neues gemeinsames Textsystem (`tx-…`) für Leistungsseiten und Wissensartikel: Kicker, Abschnittsheadline, Bausteinüberschrift, Subline, Teaser mit gelbem Strich, Fließtext, Stichpunkte, Zitat, Hinweis, Info-Box, Akkordeon.
+- Dummy-Option „Textlayout“: A Wissen zentriert/Leistungen breit (Standard), B beide breit mit Bausteinen, C beide mit Titelspalte.
+- Graue Linien über Überschriften und zwischen Stichpunkten entfallen. Hinweise „Bitte beachten Sie“ gehen immer über die volle Breite.
+- Therapieangebote, alle Wissensartikel und die übrigen Leistungsseiten auf das System umgestellt; FAQ auf allen Leistungsseiten grau-beige mit weißen Akkordeons.
+- Neue Seite `textbausteine.html` (Live-Übersicht) und `Textstruktur.md` (Formatierungsstruktur).
+- Backup des vorherigen Stands: `_backup_vor_fotos/gen_v3_runde15.py`, `style_runde15.css`, `main_runde15.js`.
+
+## Runde 17 – News auf der Startseite (19.12.2026)
+
+- Neue Dummy-Option „News (nur Startseite)“: Aus (Standard), A Karte im Startbild (weiße Karte unten rechts, schließbar), B Gelbe Leiste unter dem Bild (Hauptmeldung plus drei kurze Meldungen).
+- Inhalte (Weihnachtsgrüße, Sprechzeiten zwischen den Jahren, Drip Spa, Praxisurlaub) sind Dummy-Texte.
+- Backup des vorherigen Stands: `_backup_vor_fotos/gen_v3_runde16.py`, `style_runde16.css`, `main_runde16.js`.
+
+## Runde 18 – Feinschliff Textlayout und News (19.12.2026)
+
+- Therapieangebote: Die Tagline über „Diagnostik.“, „Therapie.“ und „Melatonin-Infusion.“ entfällt.
+- Textlayout C (Titelspalte): Teaser, Hinweise „Bitte beachten Sie“ und die Kostenbox stehen nur in der rechten Spalte.
+- News: neue Variante C „Grau-beige Leiste unter dem Bild“, die gelbe Leiste B bleibt.
+- Backup des vorherigen Stands: `_backup_vor_fotos/gen_v3_runde17.py`, `style_runde17.css`, `main_runde17.js`.
+
+## Runde 19 – Pfeile bei Ankerlinks (19.12.2026)
+
+- Links, die innerhalb derselben Seite springen (z. B. Therapieangebote: Diagnostik, Therapie, Melatonin-Infusion), zeigen einen Pfeil nach unten. Beim Überfahren bewegt er sich nach unten. Die Seite scrollt weich zum Abschnitt.
+- Links auf andere Seiten behalten den Pfeil nach rechts.
+- Backup des vorherigen Stands: `_backup_vor_fotos/style_runde18.css`.
+
+## Runde 20 – Ergänzende Schwerpunkte (19.12.2026)
+
+- Der Block „Weitere Leistungen“ am Ende jeder Leistungsseite heißt jetzt „Ergänzende Schwerpunkte“. Er zeigt nur 2–3 thematisch passende Leistungen in kompakten Zeilen.
+- Zuordnung: Multisystem → Borreliose, Darm, Tagesklinik · Darm → Multisystem, Therapie, Hausarzt · Borreliose → Multisystem, Tagesklinik, Therapie · Hausarzt → Therapie, Darm · Therapie → Tagesklinik, Multisystem, Hausarzt · Tagesklinik → Therapie, Multisystem, Borreliose.
+- Rückgängig: Dummy-Option „Weitere Leistungen (Leistungsseiten)“ → „Alle Leistungen groß“ zeigt die alte Liste.
+- Backup des vorherigen Stands: `_backup_vor_fotos/gen_v3_runde19.py`, `style_runde19.css`, `main_runde19.js`.
+
+## Runde 21 – Aufräumen (19.12.2026)
+
+- Dummy-Option „Buttons im Bildbereich“ entfernt; Startbilder bleiben ohne Buttons.
+- Block „Ergänzende Schwerpunkte“ / „Weitere Leistungen“ unten auf allen Leistungsseiten entfernt, ebenso die zugehörige Dummy-Option. Die Seiten enden mit den vertiefenden Artikeln.
+- News bleiben mit allen Varianten (Karte, gelbe Leiste, grau-beige Leiste).
+- Backup des vorherigen Stands: `_backup_vor_fotos/gen_v3_runde20.py`, `style_runde20.css`, `main_runde20.js`.
+
+## Runde 22 – Footer-Farbe testen (19.12.2026)
+
+- Neue Dummy-Option „Footer-Farbe“: Grau (bisher, #33373a, Standard), Braun #3e2e2c, Warmgrau #3a3936.
+- Backup des vorherigen Stands: `_backup_vor_fotos/gen_v3_runde21.py`, `style_runde21.css`, `main_runde21.js`.
+
+## Runde 23 – Trennlinien und Abstände (19.12.2026)
+
+- Therapieangebote: hellgraue Trennlinie unter Diagnostik (nach „Bitte beachten Sie“) und unter Therapie (nach den Therapiemethoden).
+- Dummy-Optionen starten mit „Dezent rund“ bei den Kacheln.
+- Mehr Abstand zwischen der grau-beigen FAQ-Fläche und den folgenden Artikeln (Wissensartikel und Leistungsseiten).
+- Backup des vorherigen Stands: `_backup_vor_fotos/gen_v3_runde22.py`, `style_runde22.css`, `main_runde22.js`.

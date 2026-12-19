@@ -1,9 +1,9 @@
 /* Arztpraxis Kellner – Website-Dummy v2 */
 (function () {
   var root = document.documentElement;
-  var defaults = { font: "instrument", accent: "yellow", corners: "square", menu: "mega", notice: "grey", hero: "flur", form: "side", herobtn: "off", acc: "box" }; /* Runde 12: neue Grundeinstellung */
+  var defaults = { font: "instrument", accent: "yellow", corners: "soft", menu: "mega", notice: "grey", hero: "flur", form: "side", herobtn: "off", acc: "box", txt: "mix", news: "off", foot: "grey" }; /* Runde 12: neue Grundeinstellung */
   var keys = Object.keys(defaults);
-  var fixed = { accent: 1, acc: 1 }; /* Runde 11: Akzent und FAQ-Variante fest */
+  var fixed = { accent: 1, acc: 1, herobtn: 1 }; /* Runde 11: Akzent und FAQ-Variante fest */
   function get(k) { if (fixed[k]) return defaults[k]; var v; try { v = localStorage.getItem("pk5-" + k); } catch (e) {} if (k === "font" && v === "manrope") v = null; return v || defaults[k]; }
   function apply() {
     keys.forEach(function (k) {
@@ -40,6 +40,14 @@
       dp.querySelectorAll(".dp__o button").forEach(function (b) {
         b.onclick = function () { try { localStorage.setItem("pk5-" + b.parentNode.dataset.k, b.dataset.v); } catch (e) {} apply(); placeHeader(); };
       });
+    }
+
+    /* News-Karte im Startbild: schließen (für die Sitzung) */
+    var nc = document.querySelector(".newscard");
+    if (nc) {
+      try { if (sessionStorage.getItem("pk5-news-off")) nc.classList.add("is-hidden"); } catch (e) {}
+      nc.querySelector(".newscard__x").onclick = function () { nc.classList.add("is-hidden"); try { sessionStorage.setItem("pk5-news-off", "1"); } catch (e) {} };
+      document.querySelectorAll('.dp__o[data-k="news"] button').forEach(function (b) { b.addEventListener("click", function () { nc.classList.remove("is-hidden"); try { sessionStorage.removeItem("pk5-news-off"); } catch (e) {} }); });
     }
 
     /* Hero-Einstieg */
