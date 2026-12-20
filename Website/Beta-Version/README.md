@@ -282,3 +282,8 @@ Schrift (Inter, Figtree, Manrope, Instrument Sans) · Navigation (Mega-Menü / P
 
 - Mobil- und Tablet-Menü: Unterpunkte 2 px kleiner (17 statt 19 px), Abstand minimal enger.
 - Versionsnummer für CSS/JS auf v=38.
+
+## Runde 39 – Melatonin: Kosten-Kachel entfernt (20.12.2026)
+
+- Therapieangebote, Abschnitt Melatonin-Infusion: Kachel „Kosten – 125 Euro pro Infusion“ entfernt, die Kosten stehen in den FAQ darunter.
+- Versionsnummer für CSS/JS auf v=39.
