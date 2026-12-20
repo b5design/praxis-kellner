@@ -23,7 +23,7 @@ Teaser, Hinweise und Info-Boxen stehen bei Titelspalte in der rechten Textspalte
 | Teaser | `p.tx-lead` | 22–28 px, gelber Strich links | Einstieg, 2–3 Sätze |
 | Fließtext | `p` | 18–20 px, Zeilenabstand 1,7 | Normaltext, max. ca. 70 Zeichen/Zeile |
 | Stichpunkte | `ul.tx-list`, zweispaltig `ul.tx-list--2` | gelber Strich, keine Linien | Aufzählungen, optional mit Erläuterung |
-| Zitat / Merksatz | `blockquote.tx-quote` | 26–36 px, gelbes Anführungszeichen | ein zentraler Satz |
+| Merksatz | `blockquote.tx-quote` | 24–34 px, gelbe Linie links | ein zentraler Satz; echtes Zitat selbst in Anführungszeichen setzen |
 | Hinweis | `aside.tx-note` mit `h4` | 17 px auf Grau, volle Breite | „Bitte beachten Sie“, Kassenhinweise |
 | Info-Box | `div.tx-box` | Label, 21 px Wert, optional Link | „Passende Leistung“, „Kosten“ |
 | Akkordeon | `details` in `.faq` | Grau, abgerundet, auf Weiß | längere Erklärungen (Therapiemethoden) |

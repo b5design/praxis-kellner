@@ -243,3 +243,9 @@ Schrift (Inter, Figtree, Manrope, Instrument Sans) · Navigation (Mega-Menü / P
 - Hero-Bereich: Während das Bild lädt, ist die Fläche jetzt im hellen Beige (#f4f2ee) statt Dunkelgrau. Die Abdunklung über dem Bild blendet erst mit dem Bild ein.
 - Kontaktformular: Vorname, Nachname, E-Mail und Telefon sind Pflichtfelder (Sternchen, Hinweis „* Pflichtfeld“). Beim Absenden werden leere oder ungültige Felder rot markiert.
 - Versionsnummer für CSS/JS auf v=32.
+
+## Runde 33 – Merksatz statt Zitat (20.12.2026)
+
+- Der hervorgehobene Kernsatz in den Artikeln (Post-Covid, Borreliose, Diaminoxidase) ist jetzt ein Merksatz mit gelber Linie links, wie die Einleitung. Die gesetzten Anführungszeichen sind entfernt.
+- Auf praxis-kellner.info werden keine Zitate verwendet. Ein echtes Zitat kann später einfach mit Anführungszeichen im Text gesetzt werden.
+- Versionsnummer für CSS/JS auf v=33.
