@@ -1005,3 +1005,5 @@ html[data-form="side"] .fl__aside .facts + .btn { margin-top: 0; }
    Jetzt: unten 0 + oben clamp(88px, 10vw, 144px), bei 1440px ca. 144px. Abstand Inhalt -> Linie bleibt clamp(64px, 7vw, 112px). */
 #diagnostik.txs, #therapie.txs { padding-bottom: 0; }
 #therapie.txs, #melatonin.txs { padding-top: clamp(88px, 10vw, 144px); }
+/* Runde 31: dritte Footer-Farbe – Mischung aus Grau #33373a und Warmgrau #3a3936 (#373838), etwas aufgehellt */
+html[data-foot="mid"] .footer { background: #434444; }

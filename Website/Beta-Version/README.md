@@ -231,3 +231,8 @@ Schrift (Inter, Figtree, Manrope, Instrument Sans) · Navigation (Mega-Menü / P
 - Variante A zurückgesetzt: Wissen zentriert, Leistungen wieder mit Titelspalte (Stand Runde 26–28).
 - Der kleinere Abstand nach den Trennlinien aus Runde 29 bleibt.
 - CSS und JS werden mit Versionsnummer eingebunden (style.css?v=30, main.js?v=30), damit Browser keine alte Fassung aus dem Cache zeigen.
+
+## Runde 31 – dritte Footer-Farbe (20.12.2026)
+
+- Neue Footer-Option „Mittelgrau hell“ #434444: Mischung aus Grau #33373a und Warmgrau #3a3936 (ergibt #373838), etwas heller gesetzt.
+- Versionsnummer für CSS/JS auf v=31.
