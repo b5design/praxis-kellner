@@ -225,3 +225,9 @@ Schrift (Inter, Figtree, Manrope, Instrument Sans) · Navigation (Mega-Menü / P
 - Variante A: Leistungsseiten wie das Wissensmagazin. Abschnitts-Headlines (Überblick, Was wir für Sie tun, Diagnostik, Therapie, Melatonin-Infusion) bleiben linksbündig, der übrige Inhalt steht zentriert in einer 860px-Spalte.
 - FAQ „Gut zu wissen“ unverändert.
 - Therapieangebote: Abstand von der Trennlinie zur nächsten Headline (Therapie, Melatonin-Infusion) dezent verkleinert, bei 1440px Breite von ca. 260px auf ca. 144px (Sektionsabstand unten 0, oben clamp(88px, 10vw, 144px)).
+
+## Runde 30 – Leistungen wieder mit Titelspalte (20.12.2026)
+
+- Variante A zurückgesetzt: Wissen zentriert, Leistungen wieder mit Titelspalte (Stand Runde 26–28).
+- Der kleinere Abstand nach den Trennlinien aus Runde 29 bleibt.
+- CSS und JS werden mit Versionsnummer eingebunden (style.css?v=30, main.js?v=30), damit Browser keine alte Fassung aus dem Cache zeigen.

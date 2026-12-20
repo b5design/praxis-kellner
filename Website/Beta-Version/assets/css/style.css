@@ -1000,14 +1000,6 @@ html[data-txt="mix"] .tx--leistung .tx-b--note > .tx-note, html[data-txt="mix"] 
 html[data-form="side"] .fl__aside .facts { border-bottom: 1px solid var(--line); margin-bottom: 30px; }
 html[data-form="side"] .fl__aside .facts + .btn { margin-top: 0; }
 
-/* ---------- Runde 29: Textlayout A – Leistungen wie Wissensmagazin: Headlines links, Inhalt zentriert (860px) ---------- */
-html[data-txt="mix"] .tx--leistung .tx-grid { grid-template-columns: minmax(0,1fr); row-gap: 52px; }
-html[data-txt="mix"] .tx--leistung .tx-b { display: block; max-width: 860px; margin-inline: auto; width: 100%; }
-html[data-txt="mix"] .tx--leistung .tx-bh { position: static; margin: 0 0 22px; }
-html[data-txt="mix"] .tx--leistung .tx-bc > p, html[data-txt="mix"] .tx--leistung .tx-list:not(.tx-list--2) { max-width: none; }
-/* Abschnitte mit Kicker + Headline (Für wen, Was wir für Sie tun): Headline linksbündig, Inhalt zentriert */
-html[data-txt="mix"] .tx--leistung .tx-b:has(> .tx-bh .label):has(> .tx-bh .tx-h3) { max-width: none; }
-html[data-txt="mix"] .tx--leistung .tx-b:has(> .tx-bh .label):has(> .tx-bh .tx-h3) > .tx-bc { max-width: 860px; margin-inline: auto; }
 /* Runde 29: Abstand Trennlinie -> nächste Headline (Therapie, Melatonin-Infusion) dezent kleiner.
    Vorher: Sektionsabstand unten clamp(88px, 11vw, 176px) + oben clamp(64px, 7vw, 112px), bei 1440px Breite ca. 260px.
    Jetzt: unten 0 + oben clamp(88px, 10vw, 144px), bei 1440px ca. 144px. Abstand Inhalt -> Linie bleibt clamp(64px, 7vw, 112px). */
