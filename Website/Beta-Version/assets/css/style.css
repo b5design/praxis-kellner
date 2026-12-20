@@ -1076,3 +1076,8 @@ html[data-foot="mid"] .footer { background: #434444; }
   .hero__img.has-variants img[data-v="duo"] { --hx: 9%; }
 }
 @media (max-width: 860px) and (prefers-reduced-motion: reduce) { .hero__img.has-variants img[data-v] { transform: translateX(var(--hx)) !important; } }
+
+/* ---------- Runde 38: Menü-Unterpunkte mobil/Tablet 2 px kleiner (19 -> 17 px) ---------- */
+@media (max-width: 1100px) {
+  .drawer__tiles a, .drawer__tiles a.is-img { font-size: 17px; padding: 9px 0; }
+}

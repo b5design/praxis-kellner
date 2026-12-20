@@ -277,3 +277,8 @@ Schrift (Inter, Figtree, Manrope, Instrument Sans) · Navigation (Mega-Menü / P
 - Umsetzung über translateX in Prozent der Bildbreite: Tablet (600–860 px) Flur 9 %, Gemälde 5 %, dort sind beide Ärzte zu sehen. Phone (bis 599 px) Flur 9 %, Gemälde 7 %, kleine Phones (bis 399 px) Flur 11 %, Gemälde 9 %. Auf dem Phone steht Frau Dr. Kellner rechts von der Mitte, Herr Kellner ist nicht im Bild.
 - Versionsnummer für CSS/JS auf v=37.
 - Startseite, Einstiegstext: endet jetzt nach „… chronische Erkrankungen.“ (Rest wird im Text ausgearbeitet).
+
+## Runde 38 – Menü-Unterpunkte kleiner (20.12.2026)
+
+- Mobil- und Tablet-Menü: Unterpunkte 2 px kleiner (17 statt 19 px), Abstand minimal enger.
+- Versionsnummer für CSS/JS auf v=38.
