@@ -1055,3 +1055,24 @@ html[data-foot="mid"] .footer { background: #434444; }
 @media (max-width: 860px) { .hero__img img[data-v] { object-position: 92% 20%; } }
 /* News-Karte im Startbild verworfen */
 .newscard { display: none !important; }
+/* Runde 37: Startbild mobil/Tablet – Bild höhenfüllend, rechts bündig und per translateX (Prozent der Bildbreite)
+   über den rechten Rand geschoben. So hängt der Ausschnitt nicht von der Höhe der Hero-Fläche ab. */
+@media (max-width: 860px) {
+  .hero__img.has-variants img[data-v] { position: absolute; top: 0; right: 0; left: auto; height: 100%; width: auto; max-width: none; object-fit: cover;
+    --hx: 0%; transform: translateX(var(--hx)) scale(1.12); }
+  .is-loaded .hero__img.has-variants img[data-v] { transform: translateX(var(--hx)) scale(1.02); }
+  /* Tablet: Frau Dr. Kellner rechts, Herr Kellner links angeschnitten sichtbar */
+  .hero__img.has-variants img[data-v="flur"] { --hx: 9%; }
+  .hero__img.has-variants img[data-v="duo"] { --hx: 5%; }
+}
+@media (max-width: 599px) {
+  /* Phone: Frau Dr. Kellner rechts von der Mitte, Herr Kellner nicht im Bild */
+  .hero__img.has-variants img[data-v="flur"] { --hx: 9%; }
+  .hero__img.has-variants img[data-v="duo"] { --hx: 7%; }
+}
+@media (max-width: 399px) {
+  /* kleine Phones: Bildfläche ist relativ höher, daher etwas mehr Versatz */
+  .hero__img.has-variants img[data-v="flur"] { --hx: 11%; }
+  .hero__img.has-variants img[data-v="duo"] { --hx: 9%; }
+}
+@media (max-width: 860px) and (prefers-reduced-motion: reduce) { .hero__img.has-variants img[data-v] { transform: translateX(var(--hx)) !important; } }

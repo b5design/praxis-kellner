@@ -270,3 +270,10 @@ Schrift (Inter, Figtree, Manrope, Instrument Sans) · Navigation (Mega-Menü / P
 - Startbild auf Mobil und Tablet: Bildausschnitt weiter rechts (92 %), damit Frau Dr. Kellner im Bild ist.
 - News-Option „Karte im Startbild“ verworfen. Es bleiben Aus, A · Gelbe Leiste und B · Grau-beige Leiste.
 - Versionsnummer für CSS/JS auf v=36.
+
+## Runde 37 – Startbild mobil/Tablet neu ausgerichtet (20.12.2026)
+
+- Startseite, Einstiegsmotiv: Auf Phone und Tablet wird das Bild höhenfüllend gesetzt und rechts über den Rand geschoben, damit Frau Dr. Kellner rechts im Bild steht statt mittig unter der Headline.
+- Umsetzung über translateX in Prozent der Bildbreite: Tablet (600–860 px) Flur 9 %, Gemälde 5 %, dort sind beide Ärzte zu sehen. Phone (bis 599 px) Flur 9 %, Gemälde 7 %, kleine Phones (bis 399 px) Flur 11 %, Gemälde 9 %. Auf dem Phone steht Frau Dr. Kellner rechts von der Mitte, Herr Kellner ist nicht im Bild.
+- Versionsnummer für CSS/JS auf v=37.
+- Startseite, Einstiegstext: endet jetzt nach „… chronische Erkrankungen.“ (Rest wird im Text ausgearbeitet).
