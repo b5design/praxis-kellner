@@ -4,7 +4,7 @@
   var defaults = { font: "instrument", accent: "yellow", corners: "soft", menu: "mega", notice: "grey", hero: "flur", form: "side", herobtn: "off", acc: "box", txt: "mix", news: "off", foot: "mid" }; /* Runde 12: neue Grundeinstellung */
   var keys = Object.keys(defaults);
   var fixed = { accent: 1, acc: 1, herobtn: 1, form: 1, foot: 1, notice: 1 }; /* Runde 11: Akzent und FAQ-Variante fest */
-  function get(k) { if (fixed[k]) return defaults[k]; var v; try { v = localStorage.getItem("pk5-" + k); } catch (e) {} if (k === "font" && (v === "manrope" || v === "figtree")) v = null; if (k === "txt" && v === "grid") v = null; if (k === "foot" && v === "brown") v = null; return v || defaults[k]; }
+  function get(k) { if (fixed[k]) return defaults[k]; var v; try { v = localStorage.getItem("pk5-" + k); } catch (e) {} if (k === "font" && (v === "manrope" || v === "figtree")) v = null; if (k === "txt" && v === "grid") v = null; if (k === "foot" && v === "brown") v = null; if (k === "news" && v === "card") v = null; return v || defaults[k]; }
   function apply() {
     keys.forEach(function (k) {
       root.setAttribute("data-" + k, get(k));

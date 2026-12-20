@@ -1047,3 +1047,11 @@ html[data-foot="mid"] .footer { background: #434444; }
 .drawer__info a { color: inherit; }
 .drawer__foot { display: block; }
 .drawer__foot .btn { width: 100%; justify-content: center; font-size: 18px; padding-top: 18px; padding-bottom: 18px; }
+
+/* ---------- Runde 36 ---------- */
+/* Mobilmenü: Plus-Icons wieder etwas kleiner */
+.drawer__toggle i, .drawer__toggle i svg { width: 20px; height: 20px; }
+/* Startbild mobil/Tablet: Ausschnitt nach rechts, damit Frau Dr. Kellner im Bild ist */
+@media (max-width: 860px) { .hero__img img[data-v] { object-position: 92% 20%; } }
+/* News-Karte im Startbild verworfen */
+.newscard { display: none !important; }

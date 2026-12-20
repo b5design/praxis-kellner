@@ -263,3 +263,10 @@ Schrift (Inter, Figtree, Manrope, Instrument Sans) · Navigation (Mega-Menü / P
 - Telefon und Sprechzeiten stehen jetzt oben im weißen Bereich unter Kontakt, linksbündig und größer. Unten bleibt nur der Button „Termin anfragen“, mit größerer Schrift.
 - Öffnet man einen Menüpunkt, schließt sich der zuvor geöffnete automatisch.
 - Versionsnummer für CSS/JS auf v=35.
+
+## Runde 36 – Feinschliff mobil, News-Karte verworfen (20.12.2026)
+
+- Mobilmenü: Plus-Icons etwas kleiner (20 statt 26 px).
+- Startbild auf Mobil und Tablet: Bildausschnitt weiter rechts (92 %), damit Frau Dr. Kellner im Bild ist.
+- News-Option „Karte im Startbild“ verworfen. Es bleiben Aus, A · Gelbe Leiste und B · Grau-beige Leiste.
+- Versionsnummer für CSS/JS auf v=36.
