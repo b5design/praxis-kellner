@@ -1,9 +1,9 @@
 /* Arztpraxis Kellner – Website-Dummy v2 */
 (function () {
   var root = document.documentElement;
-  var defaults = { font: "instrument", accent: "yellow", corners: "soft", menu: "mega", notice: "grey", hero: "flur", form: "side", herobtn: "off", acc: "box", txt: "mix", news: "off", foot: "grey" }; /* Runde 12: neue Grundeinstellung */
+  var defaults = { font: "instrument", accent: "yellow", corners: "soft", menu: "mega", notice: "grey", hero: "flur", form: "side", herobtn: "off", acc: "box", txt: "mix", news: "off", foot: "mid" }; /* Runde 12: neue Grundeinstellung */
   var keys = Object.keys(defaults);
-  var fixed = { accent: 1, acc: 1, herobtn: 1, form: 1 }; /* Runde 11: Akzent und FAQ-Variante fest */
+  var fixed = { accent: 1, acc: 1, herobtn: 1, form: 1, foot: 1 }; /* Runde 11: Akzent und FAQ-Variante fest */
   function get(k) { if (fixed[k]) return defaults[k]; var v; try { v = localStorage.getItem("pk5-" + k); } catch (e) {} if (k === "font" && v === "manrope") v = null; if (k === "txt" && v === "grid") v = null; if (k === "foot" && v === "brown") v = null; return v || defaults[k]; }
   function apply() {
     keys.forEach(function (k) {
@@ -210,6 +210,11 @@
 
     /* Formular (Dummy) */
     var form = document.querySelector(".form");
-    form && form.addEventListener("submit", function (e) { e.preventDefault(); var m = document.querySelector(".form-msg"); m.classList.add("is-visible"); m.scrollIntoView({ behavior: "smooth", block: "center" }); });
+    form && form.querySelectorAll("[required]").forEach(function (i) { i.addEventListener("input", function () { if (i.checkValidity() && i.value.trim()) i.closest(".field").classList.remove("is-error"); }); });
+    form && form.addEventListener("submit", function (e) { e.preventDefault();
+      /* Runde 32: Pflichtfelder Vorname, Nachname, E-Mail, Telefon */
+      var bad = []; form.querySelectorAll("[required]").forEach(function (i) { var ok = i.value.trim() && i.checkValidity(); i.closest(".field").classList.toggle("is-error", !ok); i.setAttribute("aria-invalid", ok ? "false" : "true"); if (!ok) bad.push(i); });
+      if (bad.length) { bad[0].focus({ preventScroll: true }); bad[0].scrollIntoView({ behavior: "smooth", block: "center" }); return; }
+      var m = document.querySelector(".form-msg"); m.classList.add("is-visible"); m.scrollIntoView({ behavior: "smooth", block: "center" }); });
   });
 })();

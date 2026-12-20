@@ -236,3 +236,10 @@ Schrift (Inter, Figtree, Manrope, Instrument Sans) · Navigation (Mega-Menü / P
 
 - Neue Footer-Option „Mittelgrau hell“ #434444: Mischung aus Grau #33373a und Warmgrau #3a3936 (ergibt #373838), etwas heller gesetzt.
 - Versionsnummer für CSS/JS auf v=31.
+
+## Runde 32 – Footer-Farbe festgelegt, Hero-Ladefläche beige (20.12.2026)
+
+- Footer dauerhaft in Mittelgrau hell #434444, die Option „Footer-Farbe“ ist aus den Dummy-Optionen entfernt.
+- Hero-Bereich: Während das Bild lädt, ist die Fläche jetzt im hellen Beige (#f4f2ee) statt Dunkelgrau. Die Abdunklung über dem Bild blendet erst mit dem Bild ein.
+- Kontaktformular: Vorname, Nachname, E-Mail und Telefon sind Pflichtfelder (Sternchen, Hinweis „* Pflichtfeld“). Beim Absenden werden leere oder ungültige Felder rot markiert.
+- Versionsnummer für CSS/JS auf v=32.
