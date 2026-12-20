@@ -249,3 +249,17 @@ Schrift (Inter, Figtree, Manrope, Instrument Sans) · Navigation (Mega-Menü / P
 - Der hervorgehobene Kernsatz in den Artikeln (Post-Covid, Borreliose, Diaminoxidase) ist jetzt ein Merksatz mit gelber Linie links, wie die Einleitung. Die gesetzten Anführungszeichen sind entfernt.
 - Auf praxis-kellner.info werden keine Zitate verwendet. Ein echtes Zitat kann später einfach mit Anführungszeichen im Text gesetzt werden.
 - Versionsnummer für CSS/JS auf v=33.
+
+## Runde 34 – Dummy-Optionen und Mobilmenü (20.12.2026)
+
+- Schrift-Optionen: Figtree entfernt, Instrument Sans steht an erster Stelle (Standard), danach Inter.
+- Option „Praxis-Hinweis“ Grau/Gelb entfernt, der Hinweis bleibt grau.
+- Mobil- bzw. Panel-Menü: Logo im Menükopf entfernt, Schließen-Kreuz kleiner (22 px), Trennlinien entfernt, Pfeil bei Kontakt entfernt, Hauptbegriffe dezent kleiner (22 statt 24 px mobil) und enger, Plus-Icons größer mit feinerer Kontur.
+- Versionsnummer für CSS/JS auf v=34.
+
+## Runde 35 – Panel-Menü (20.12.2026)
+
+- Variante „Panel rechts“: Auf dem Desktop steht „Menü“ neben dem Menü-Icon, auf Tablet und Mobil nur das Icon.
+- Telefon und Sprechzeiten stehen jetzt oben im weißen Bereich unter Kontakt, linksbündig und größer. Unten bleibt nur der Button „Termin anfragen“, mit größerer Schrift.
+- Öffnet man einen Menüpunkt, schließt sich der zuvor geöffnete automatisch.
+- Versionsnummer für CSS/JS auf v=35.

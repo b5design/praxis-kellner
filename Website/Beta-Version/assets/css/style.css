@@ -1025,3 +1025,25 @@ html[data-foot="mid"] .footer { background: #434444; }
 /* ---------- Runde 33: Merksatz statt Zitat – gelbe Linie links wie Einleitung, keine gesetzten Anführungszeichen ---------- */
 .tx-quote { margin: 40px 0; padding-left: 28px; border-left: 3px solid var(--accent); font-size: clamp(22px, 1.8vw, 30px); line-height: 1.4; letter-spacing: -0.015em; max-width: 38em; }
 .tx-quote::before { content: none; display: none; }
+
+/* ---------- Runde 34: Mobil-/Panel-Menü ruhiger ---------- */
+.drawer__head { justify-content: flex-end; }
+.drawer__close { width: 44px; height: 44px; }
+.drawer__close svg { width: 22px; height: 22px; }
+.drawer__group, .drawer__single { border-top: 0; }
+.drawer__toggle, .drawer__single { font-size: clamp(22px, 2vw, 30px); padding: 15px 0; }
+.drawer__toggle i { display: flex; width: 26px; height: 26px; font-size: 0; }
+.drawer__toggle i svg { width: 26px; height: 26px; display: block; }
+.drawer__group.is-open .drawer__tiles { padding-bottom: 12px; }
+
+/* ---------- Runde 35: Panel-Menü ---------- */
+.menu-btn__txt { display: none; }
+@media (min-width: 1101px) {
+  html[data-menu="drawer"] .menu-btn { width: auto; }
+  html[data-menu="drawer"] .menu-btn__txt { display: inline; font-size: 16px; font-weight: 500; }
+}
+.drawer__info { margin-top: 36px; display: grid; gap: 18px; font-size: 19px; line-height: 1.4; text-align: left; }
+.drawer__info b { display: block; font-size: 13px; font-weight: 500; letter-spacing: .12em; text-transform: uppercase; color: var(--meta, #6b6f72); margin-bottom: 4px; }
+.drawer__info a { color: inherit; }
+.drawer__foot { display: block; }
+.drawer__foot .btn { width: 100%; justify-content: center; font-size: 18px; padding-top: 18px; padding-bottom: 18px; }

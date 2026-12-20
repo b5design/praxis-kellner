@@ -3,8 +3,8 @@
   var root = document.documentElement;
   var defaults = { font: "instrument", accent: "yellow", corners: "soft", menu: "mega", notice: "grey", hero: "flur", form: "side", herobtn: "off", acc: "box", txt: "mix", news: "off", foot: "mid" }; /* Runde 12: neue Grundeinstellung */
   var keys = Object.keys(defaults);
-  var fixed = { accent: 1, acc: 1, herobtn: 1, form: 1, foot: 1 }; /* Runde 11: Akzent und FAQ-Variante fest */
-  function get(k) { if (fixed[k]) return defaults[k]; var v; try { v = localStorage.getItem("pk5-" + k); } catch (e) {} if (k === "font" && v === "manrope") v = null; if (k === "txt" && v === "grid") v = null; if (k === "foot" && v === "brown") v = null; return v || defaults[k]; }
+  var fixed = { accent: 1, acc: 1, herobtn: 1, form: 1, foot: 1, notice: 1 }; /* Runde 11: Akzent und FAQ-Variante fest */
+  function get(k) { if (fixed[k]) return defaults[k]; var v; try { v = localStorage.getItem("pk5-" + k); } catch (e) {} if (k === "font" && (v === "manrope" || v === "figtree")) v = null; if (k === "txt" && v === "grid") v = null; if (k === "foot" && v === "brown") v = null; return v || defaults[k]; }
   function apply() {
     keys.forEach(function (k) {
       root.setAttribute("data-" + k, get(k));
@@ -109,7 +109,7 @@
     mb && (mb.onclick = function () { body.classList.add("drawer-open"); mb.setAttribute("aria-expanded", "true"); });
     document.querySelectorAll(".drawer__close, .drawer-bg").forEach(function (x) { x.onclick = closeDrawer; });
     document.querySelectorAll(".drawer__toggle").forEach(function (t) {
-      t.onclick = function () { t.parentNode.classList.toggle("is-open"); t.setAttribute("aria-expanded", t.parentNode.classList.contains("is-open")); };
+      t.onclick = function () { var g = t.parentNode, open = !g.classList.contains("is-open"); document.querySelectorAll(".drawer__group.is-open").forEach(function (o) { if (o !== g) { o.classList.remove("is-open"); o.querySelector(".drawer__toggle").setAttribute("aria-expanded", "false"); } }); g.classList.toggle("is-open", open); t.setAttribute("aria-expanded", open); };
     });
 
     /* Akkordeon: Inhalt schiebt sich weich auf, immer nur eine Frage offen */
