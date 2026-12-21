@@ -287,3 +287,10 @@ Schrift (Inter, Figtree, Manrope, Instrument Sans) · Navigation (Mega-Menü / P
 
 - Therapieangebote, Abschnitt Melatonin-Infusion: Kachel „Kosten – 125 Euro pro Infusion“ entfernt, die Kosten stehen in den FAQ darunter.
 - Versionsnummer für CSS/JS auf v=39.
+
+## Runde 40 – eigene Datenschutz-Seite (21.12.2026)
+
+- Neue Seite `datenschutz.html` (Dummy): Hinweis, dass die Datenschutzerklärung für die neue Website neu erstellt wird (z. B. wegen Kontaktformular, Schriften, Kartendienst und Hosting), dazu verantwortliche Stelle und geplante Inhalte als Platzhalter.
+- Der Datenschutz-Abschnitt im Impressum ist entfernt.
+- Footer-Link „Datenschutz“ und der Link im Einwilligungstext des Kontaktformulars führen auf die neue Seite.
+- Versionsnummer für CSS/JS auf v=40.
